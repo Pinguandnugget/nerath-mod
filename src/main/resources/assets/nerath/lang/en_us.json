@@ -1,0 +1,8 @@
+{
+  "entity.nerath.nerath": "Nerath",
+  "item.nerath.nerath_spawn_egg": "Nerath Spawn Egg",
+  "death.attack.nerath_grab": "%1$s was dragged into the depths by %2$s",
+  "death.attack.nerath_grab.player": "%1$s was dragged into the depths by %2$s",
+  "message.nerath.commands_blocked": "You can't use commands while Nerath has you!",
+  "message.nerath.item_blocked": "You can't use that while Nerath has you!"
+}

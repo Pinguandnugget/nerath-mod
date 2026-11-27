@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.nerath.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["CommandManagerMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

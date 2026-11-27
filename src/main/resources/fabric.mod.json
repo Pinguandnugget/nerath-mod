@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "nerath",
+  "version": "${version}",
+  "name": "Nerath",
+  "description": "Nerath, a hostile deep-sea entity that grabs players and drags them into the depths.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nerath.NerathMod"],
+    "client": ["com.nerath.client.NerathClient"]
+  },
+  "mixins": ["nerath.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.7"
+  }
+}
