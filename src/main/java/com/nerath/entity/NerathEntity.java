@@ -447,7 +447,7 @@ public class NerathEntity extends HostileEntity implements GeoEntity {
     }
 
     @Override public boolean handleFallDamage(float fallDistance, float damageMultiplier, DamageSource source) { return false; }
-    @Override public boolean canBreatheInWater() { return true; }
+  
     @Override public boolean isPushedByFluids() { return false; }
     @Override public boolean isPushable() { return !isGrabbing() && super.isPushable(); }
 
