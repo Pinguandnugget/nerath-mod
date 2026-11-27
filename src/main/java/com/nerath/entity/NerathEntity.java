@@ -410,7 +410,7 @@ public class NerathEntity extends HostileEntity implements GeoEntity {
         this.desiredVelocity = delta.multiply(Math.min(speed, dist) / dist);
         if (delta.x * delta.x + delta.z * delta.z > 0.01) {
             float yaw = (float) (MathHelper.atan2(delta.z, delta.x) * 180.0 / Math.PI) - 90.0F;
-            setYaw(MathHelper.stepAngleTowards(getYaw(), yaw, 40.0F));
+            setYaw(getYaw() + MathHelper.clamp(MathHelper.wrapDegrees(yaw - getYaw()), -40.0F, 40.0F));
             setBodyYaw(getYaw());
             setHeadYaw(getYaw());
         }
